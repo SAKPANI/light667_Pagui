@@ -1,90 +1,106 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Kokou Armand Light DJOSSOU (@light667) — AI & Machine Learning Engineer" width="100%"/>
-</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kokou-light-djossou-90216233b/"><img src="assets/icons/linkedin.svg" width="48" alt="LinkedIn"/></a>&nbsp;
-  <a href="https://www.instagram.com/l_ight.ai"><img src="assets/icons/instagram.svg" width="48" alt="Instagram"/></a>&nbsp;
-  <a href="https://lightdjossou-portfolio.vercel.app/"><img src="assets/icons/vercel.svg" width="48" alt="Portfolio"/></a>&nbsp;
-  <a href="mailto:nethaniahdjossou@gmail.com"><img src="assets/icons/gmail.svg" width="48" alt="Gmail"/></a>
+<div align="center">
+
+# SAKPANI Paguiyedou
+
+### AI & Big Data Student | Aspiring AI/ML Engineer
+
+*Learning, building and exploring the world of Data Science and Artificial Intelligence.*
+
+<p>
+  <a href="https://github.com/SAKPANI">
+    <img src="https://img.shields.io/badge/GitHub-SAKPANI-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Lom%C3%A9%2C%20Togo-008751?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Data%20Science%20%26%20AI-blue?style=for-the-badge" />
 </p>
+
+</div>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Studying **AI & Big Data** at the Polytechnic School of Lomé — University of Lomé
-- 🤖 **AI & ML Engineer**: machine learning, deep learning, data pipelines and **Generative AI** (LLMs, RAG, prompt engineering, LangChain)
-- 💼 Interned in **Generative AI & Data Science** (Mawaba Technologies) and **Machine Learning** (AnalystLab Africa)
-- 🌍 Volunteer web developer for social-impact projects at Neuractif Initiatives
-- 📫 Reach me at **nethaniahdjossou@gmail.com**
+- 🎓 Second-year student in **Artificial Intelligence & Big Data** at the École Nationale Polytechnique de Lomé (ENP).
+- 📊 Building my foundations in **Data Science**, data analysis and Machine Learning.
+- 🤖 Exploring Machine Learning algorithms and developing practical AI projects.
+- 🧠 Interested in understanding how data can be transformed into useful insights and intelligent solutions.
+- 🚀 Working towards becoming an **AI/ML Engineer**, capable of designing models and deploying them into production.
+- 🌍 Based in Lomé, Togo.
+- 🤝 Open to learning opportunities, internships and collaborations in Data Science and AI.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Tech Stack & Tools
 
-<p align="left">
-  <img src="assets/icons/python.svg" width="52" title="Python" alt="Python"/>
-  <img src="assets/icons/pytorch.svg" width="52" title="PyTorch" alt="PyTorch"/>
-  <img src="assets/icons/tensorflow.svg" width="52" title="TensorFlow" alt="TensorFlow"/>
-  <img src="assets/icons/scikitlearn.svg" width="52" title="scikit-learn" alt="scikit-learn"/>
-  <img src="assets/icons/pandas.svg" width="52" title="Pandas" alt="Pandas"/>
-  <img src="assets/icons/numpy.svg" width="52" title="NumPy" alt="NumPy"/>
-  <img src="assets/icons/opencv.svg" width="52" title="OpenCV" alt="OpenCV"/>
-  <img src="assets/icons/huggingface.svg" width="52" title="Hugging Face" alt="Hugging Face"/>
-  <img src="assets/icons/langchain.svg" width="52" title="LangChain" alt="LangChain"/>
-  <img src="assets/icons/mlflow.svg" width="52" title="MLflow" alt="MLflow"/>
-  <img src="assets/icons/jupyter.svg" width="52" title="Jupyter" alt="Jupyter"/>
-  <img src="assets/icons/streamlit.svg" width="52" title="Streamlit" alt="Streamlit"/>
-  <br/>
-  <img src="assets/icons/postgresql.svg" width="52" title="PostgreSQL" alt="PostgreSQL"/>
-  <img src="assets/icons/mysql.svg" width="52" title="MySQL" alt="MySQL"/>
-  <img src="assets/icons/sqlite.svg" width="52" title="SQLite" alt="SQLite"/>
-  <img src="assets/icons/supabase.svg" width="52" title="Supabase" alt="Supabase"/>
-  <img src="assets/icons/firebase.svg" width="52" title="Firebase" alt="Firebase"/>
-  <img src="assets/icons/fastapi.svg" width="52" title="FastAPI" alt="FastAPI"/>
-  <img src="assets/icons/flutter.svg" width="52" title="Flutter" alt="Flutter"/>
-  <img src="assets/icons/docker.svg" width="52" title="Docker" alt="Docker"/>
-  <img src="assets/icons/git.svg" width="52" title="Git" alt="Git"/>
-  <img src="assets/icons/github.svg" width="52" title="GitHub" alt="GitHub"/>
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+</p>
+
+**Data Science & Machine Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+</p>
+
+**Backend & Development Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
 ---
 
 ### 📌 Featured Projects
 
-| Project | Description | Stack |
+| Project | Description | Technologies |
 |---|---|---|
-| 🧠 **[Oren](https://oren-agent.vercel.app/)** | AI assistant for small businesses in francophone Africa: a restaurant owner in Lomé uploads a menu photo or a few documents, or answers an AI interview by voice, and gets a customer-facing assistant in under an hour | Next.js, TypeScript, Supabase, Tailwind CSS, Meta Model API |
-| 🚢 **Titanic Predictive Modeling** | Full data science pipeline: EDA, visualization, model training | Pandas, Matplotlib, scikit-learn |
-| 🍔 **FoodOrderBot** | Conversational agent automating restaurant order-taking | Python, LangChain, Gemini, Chainlit |
-| 📊 **Credit Scoring** | Machine learning model predicting payment default | Machine Learning |
-| 🩺 **[PulseAI](https://pulse-34ai.vercel.app)** | AI-driven medical diagnosis & hospital routing prototype for Africa | FastAPI, Mistral, Supabase, Flutter |
-| 🎓 **[Boursio](https://boursio.web.app)** | AI platform helping African students find and apply for scholarships | — |
-| 🩹 **[Miabe Assistant](https://miabe-assistant.web.app)** | Study assistant for STEM students — chatbot plus a library of course materials and exercises | — |
+| 🩺 **[NutriShield](https://github.com/SAKPANI/Nutrishield)** | Machine Learning project focused on malnutrition classification and prediction. Includes model development and a FastAPI backend. | Python, Pandas, Scikit-learn, FastAPI |
+| 🧠 **NutriPulse** | AI4Youth 2026 hackathon project exploring AI and Data Science for health-related challenges. | Data Science, Machine Learning, SHAP |
+| 🌍 **TERRA SONNORA** | NASA Space Apps project exploring the sonification of Earth observation data to make information more accessible. | NASA Data, React, TypeScript, MapLibre |
 
 ---
 
-### 📊 GitHub Stats
+### 📚 Currently Learning
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/light667?style=for-the-badge&logo=github&label=Followers" alt="Followers"/>
-  <img src="https://komarev.com/ghpvc/?username=light667&style=for-the-badge&label=Profile+views" alt="Profile views"/>
-</p>
-
-<p align="center">
-  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="48%" alt="GitHub stats"/>
-  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" alt="Most used languages"/>
-</p>
-<p align="center">
-  <img src="profile-summary-card-output/tokyonight/4-productive-time.svg" width="48%" alt="Productive time"/>
-  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" alt="Repos per language"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/light667/light667/output/github-snake.svg" alt="Contribution snake"/>
-</p>
+- Data analysis and exploratory data analysis (EDA).
+- Data preprocessing and feature engineering.
+- Machine Learning algorithms with Scikit-learn.
+- Model evaluation and interpretation.
+- Building APIs with FastAPI.
+- Understanding the fundamentals of AI and Big Data.
 
 ---
 
-<p align="center"><i>Open to internships and collaborations in AI / Machine Learning / Generative AI 🚀</i></p>
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SAKPANI&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKPANI&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=SAKPANI&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Learning today, building tomorrow.
+
+*Driven by curiosity, guided by data, inspired by AI.*
+
+</div>
