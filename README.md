@@ -1,197 +1,178 @@
 
-<!-- ===================================================== -->
-<!--                 SAKPANI - GITHUB PROFILE              -->
-<!--                 VS CODE DARK EDITION                  -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:007ACC,50:1E1E1E,100:4EC9B0&text=SAKPANI%20Paguiyedou&fontColor=D4D4D4&fontSize=42&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Big%20Data%20Student%20%7C%20Aspiring%20AI%2FML%20Engineer&descAlignY=58&descSize=16"
-    width="100%"
-    alt="SAKPANI profile header"
-  />
+<img src="assets/header.svg" width="100%" alt="SAKPANI.P — Think. Analyze. Build."/>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=4EC9B0&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile+%F0%9F%91%8B;Exploring+Data+Science+%26+Machine+Learning;Building+my+AI%2FML+Engineer+journey;Learning.+Building.+Improving."
-    alt="Animated introduction"
-  />
+<br/>
 
-  <br/>
+<a href="https://github.com/SAKPANI">
+  <img src="https://img.shields.io/badge/GitHub-SAKPANI-1E1E1E?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-007ACC?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <img src="https://komarev.com/ghpvc/?username=SAKPANI&label=PROFILE+VIEWS&color=007ACC&style=flat-square" alt="Profile views"/>
-  <a href="https://github.com/SAKPANI?tab=followers">
-    <img src="https://img.shields.io/github/followers/SAKPANI?label=FOLLOWERS&style=flat-square&color=4EC9B0&labelColor=1E1E1E" alt="Followers"/>
-  </a>
-  <a href="https://github.com/SAKPANI">
-    <img src="https://img.shields.io/github/stars/SAKPANI?affiliations=OWNER&style=flat-square&color=C586C0&labelColor=1E1E1E" alt="Stars"/>
-  </a>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=4EC9B0&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Big+Data+Student;Exploring+Data+Science+%26+Machine+Learning;Learning+to+build+intelligent+solutions;Future+AI%2FML+Engineer" alt="Animated introduction"/>
+
+<br/>
+
+*Turning curiosity into knowledge, data into insights, and ideas into intelligent solutions.*
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## `01 // ABOUT ME`
+## `01.` &nbsp; WHO AM I?
 
 ```python
-class SAKPANI:
+class Sakpani:
     def __init__(self):
         self.name = "Paguiyedou SAKPANI"
-        self.role = "AI & Big Data Student"
-        self.school = "ENP de Lomé"
+        self.education = "AI & Big Data Student"
+        self.school = "École Nationale Polytechnique de Lomé"
         self.location = "Lomé, Togo"
 
         self.interests = [
             "Data Science",
             "Machine Learning",
-            "Artificial Intelligence",
-            "Data Analysis"
+            "Artificial Intelligence"
         ]
 
-        self.current_goal = (
-            "Become an AI/ML Engineer "
-            "capable of building and deploying models."
-        )
+        self.goal = "AI/ML Engineer"
 
-    def say_hello(self):
-        print("Learning every day. Building with purpose.")
+    def philosophy(self):
+        return "Understand deeply. Build carefully. Keep improving."
 
-me = SAKPANI()
-me.say_hello()
+
+me = Sakpani()
 ```
 
-🎓 Second-year student in Artificial Intelligence & Big Data at the École Nationale Polytechnique de Lomé.
+I'm a second-year **Artificial Intelligence & Big Data student** passionate about understanding how data can help us make better decisions and build useful solutions.
 
-I'm building my foundations in Data Science and Machine Learning, exploring data, experimenting with models and developing practical projects.
+I'm currently strengthening my foundations in Data Science and Machine Learning, working on practical projects and progressively exploring how models can be integrated into real applications.
 
-My objective is to grow into an **AI/ML Engineer**, capable of designing intelligent solutions and bringing models into production.
+My ambition is to become an **AI/ML Engineer capable of designing models and deploying them into production.**
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## `02 // TECH STACK`
+## `02.` &nbsp; MY TECHNICAL UNIVERSE
 
 <div align="center">
 
-  **Languages & Data**
+### DATA SCIENCE
 
-  <img src="https://skillicons.dev/icons?i=python,c,html,css&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/>
+<img src="https://cdn.simpleicons.org/numpy/4DABCF" height="48" alt="NumPy"/>
+<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas"/>
+<img src="https://cdn.simpleicons.org/matplotlib/FFFFFF" height="48" alt="Matplotlib"/>
 
-  <br/>
+### MACHINE LEARNING
 
-  **Data Science & Machine Learning**
+<img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="48" alt="Scikit-learn"/>
 
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=4EC9B0"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-1E1E1E?style=for-the-badge&logo=plotly&logoColor=4EC9B0"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+### BACKEND & PROGRAMMING
 
-  <br/><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,c,html,css" height="48" alt="FastAPI, C, HTML and CSS"/>
 
-  **Tools & Environment**
+### TOOLS & WORKFLOW
 
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi,jupyter&theme=dark" alt="Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" height="48" alt="Git, GitHub and VS Code"/>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## `03 // FEATURED PROJECTS`
+## `03.` &nbsp; SELECTED PROJECTS
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🥗 NutriShield
+<a href="https://github.com/SAKPANI/Nutrishield">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SAKPANI&repo=Nutrishield&theme=transparent&hide_border=true&bg_color=1E1E1E&title_color=4EC9B0&icon_color=007ACC&text_color=C9D1D9" width="49%" alt="NutriShield"/>
+</a>
+<a href="https://github.com/SAKPANI/Formation-Data_Science-et-Machine-Learning">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SAKPANI&repo=Formation-Data_Science-et-Machine-Learning&theme=transparent&hide_border=true&bg_color=1E1E1E&title_color=4EC9B0&icon_color=007ACC&text_color=C9D1D9" width="49%" alt="Data Science learning repository"/>
+</a>
 
-**Machine Learning · Health**
+</div>
 
-A project focused on malnutrition-related classification using Machine Learning.
+### `01` — NutriShield
 
-- Data exploration
-- Model development
-- FastAPI integration
+A Machine Learning project exploring malnutrition risk classification.
+
+- Data exploration and model experimentation.
+- Classification approach.
+- API built with FastAPI.
+- Currently being improved.
 
 [Explore repository →](https://github.com/SAKPANI/Nutrishield)
 
-</td>
-<td width="50%" valign="top">
+### `02` — Data Science & Machine Learning
 
-### 📊 Data Science Learning
-
-**Data Analysis · Machine Learning**
-
-My learning journey through practical Data Science and Machine Learning exercises.
-
-- Python
-- Data manipulation
-- Model experimentation
+My practical learning space: exercises, experiments and implementations as I strengthen my foundations.
 
 [Explore repository →](https://github.com/SAKPANI/Formation-Data_Science-et-Machine-Learning)
 
-</td>
-</tr>
-</table>
+### `03` — More experiments
 
----
+I also explore programming, data analysis and collaborative projects. My repositories document the progress, experiments and lessons behind that journey.
 
-## `04 // GITHUB ANALYTICS`
+[Explore all repositories →](https://github.com/SAKPANI?tab=repositories)
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## `04.` &nbsp; GITHUB ANALYTICS
 
 <div align="center">
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=SAKPANI&show_icons=true&hide_border=true&bg_color=1E1E1E&title_color=007ACC&icon_color=4EC9B0&text_color=D4D4D4&ring_color=C586C0"
-    height="170"
-    alt="GitHub statistics"
-  />
+<a href="https://github.com/SAKPANI">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SAKPANI&show_icons=true&include_all_commits=true&hide_border=true&bg_color=1E1E1E&title_color=4EC9B0&icon_color=007ACC&text_color=C9D1D9&ring_color=C586C0" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/SAKPANI">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKPANI&layout=compact&langs_count=6&hide_border=true&bg_color=1E1E1E&title_color=4EC9B0&text_color=C9D1D9" alt="Most used languages"/>
+</a>
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAKPANI&layout=compact&hide_border=true&bg_color=1E1E1E&title_color=007ACC&text_color=D4D4D4"
-    height="170"
-    alt="Top programming languages"
-  />
+<br/><br/>
 
-  <br/>
+<img width="85%" src="https://streak-stats.demolab.com?user=SAKPANI&hide_border=true&background=1E1E1E&ring=007ACC&fire=C586C0&currStreakLabel=4EC9B0&sideLabels=C9D1D9&dates=808080&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak"/>
 
-  <img
-    src="https://streak-stats.demolab.com?user=SAKPANI&theme=tokyonight&hide_border=true&background=1E1E1E&ring=007ACC&fire=C586C0&currStreakLabel=4EC9B0"
-    width="70%"
-    alt="GitHub contribution streak"
-  />
+<br/><br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=SAKPANI&bg_color=1E1E1E&color=C9D1D9&line=007ACC&point=4EC9B0&area=true&hide_border=true" alt="Contribution graph"/>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## `05 // CONTRIBUTION ACTIVITY`
+## `05.` &nbsp; CURRENT DIRECTION
 
-<div align="center">
+```text
+[01] Strengthen Data Science foundations
+[02] Deepen Machine Learning knowledge
+[03] Build meaningful end-to-end projects
+[04] Learn model deployment and production workflows
+[05] Grow into an AI/ML Engineer
+```
 
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SAKPANI&bg_color=1E1E1E&color=D4D4D4&line=007ACC&point=4EC9B0&area=true&hide_border=true"
-    width="100%"
-    alt="Contribution activity graph"
-  />
-
-</div>
-
----
-
-## `06 // CONNECT WITH ME`
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
-  <a href="https://github.com/SAKPANI">
-    <img src="https://img.shields.io/badge/GitHub-1E1E1E?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+### `KEEP LEARNING. KEEP BUILDING.`
 
-  <br/><br/>
+*The journey is still in progress.*
 
-  *Open to learning, collaboration and meaningful projects.*
+<br/>
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:4EC9B0,100:007ACC&height=100&section=footer"
-    width="100%"
-    alt="Footer"
-  />
+<a href="https://github.com/SAKPANI">
+  <img src="https://img.shields.io/badge/LET'S_BUILD_SOMETHING-007ACC?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="SAKPANI.P — Keep building"/>
+
+<sub>Designed with curiosity and a little obsession for clean code.</sub>
 
 </div>
